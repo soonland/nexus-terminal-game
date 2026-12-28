@@ -173,8 +173,8 @@ importers:
         specifier: ^5.3.0
         version: 5.3.0
       '@fontsource/vt323':
-        specifier: ^5.3.0
-        version: 5.3.0
+        specifier: ^6.0.0
+        version: 6.0.0
       '@hono/vercel':
         specifier: ^1.0.1
         version: 1.0.1(hono@5.0.1)
@@ -513,8 +513,8 @@ packages:
   '@fontsource/ibm-plex-mono@5.3.0':
     resolution: {integrity: sha512-eTgnZjZEGk1QtD3ZstF+Vclo2HLAni8YMy34/DxllwZvyz1lR/1RF/xTiAquOBO7MvqBx8D2Ig2WCPMVfdZu7Q==}
 
-  '@fontsource/vt323@5.3.0':
-    resolution: {integrity: sha512-3w33Rg/0+R1587HQfz4t7Q7e0GGeCqr3wmzIwqdGInUnrGEwMA5eX39GP4Z9wpTQnwfhVOhYuxuRwRUeIcicbw==}
+  '@fontsource/vt323@6.0.0':
+    resolution: {integrity: sha512-PXx7lCjBSjVHvZcPi8UbTrfTVDRLbpR9g+lvx0BgxWl+ilU4/lgQj+MB7vwK68Gdn21WE5ZDOFjY8zjAhXRgdw==}
 
   '@hono/vercel@1.0.1':
     resolution: {integrity: sha512-2g9P7VOHB7k99t20vZd6Mv8Pvq/PwgTYI29NBgDPohUy4KNceylHW7hCSrD7Q8XrbFo0p+Na2ScymTFDCRX3Uw==}
@@ -2771,7 +2771,7 @@ snapshots:
 
   '@fontsource/ibm-plex-mono@5.3.0': {}
 
-  '@fontsource/vt323@5.3.0': {}
+  '@fontsource/vt323@6.0.0': {}
 
   '@hono/vercel@1.0.1(hono@5.0.1)':
     dependencies:
