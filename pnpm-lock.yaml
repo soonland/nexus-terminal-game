@@ -170,8 +170,8 @@ importers:
         specifier: ^6.0.0
         version: 6.0.0
       '@fontsource/ibm-plex-mono':
-        specifier: ^5.3.0
-        version: 5.3.0
+        specifier: ^6.0.0
+        version: 6.0.0
       '@fontsource/vt323':
         specifier: ^6.0.0
         version: 6.0.0
@@ -510,8 +510,8 @@ packages:
   '@fontsource/fira-code@6.0.0':
     resolution: {integrity: sha512-M+pzb7bq4KASXRbFUkd5wDbDZmgiHwfGIh/+A8GYO+eh36FQ+SYM5rf2pd4m4rvkPYrwZ2jF0wo9TfdG34Kbig==}
 
-  '@fontsource/ibm-plex-mono@5.3.0':
-    resolution: {integrity: sha512-eTgnZjZEGk1QtD3ZstF+Vclo2HLAni8YMy34/DxllwZvyz1lR/1RF/xTiAquOBO7MvqBx8D2Ig2WCPMVfdZu7Q==}
+  '@fontsource/ibm-plex-mono@6.0.0':
+    resolution: {integrity: sha512-tx9ksbWJzCJLroqro+mscU1O82pkhY1EnMmzToY6GPJ+wmVPYiQfgykYzzk/XX59PP0PexpbpDZANHbidMAsQw==}
 
   '@fontsource/vt323@6.0.0':
     resolution: {integrity: sha512-PXx7lCjBSjVHvZcPi8UbTrfTVDRLbpR9g+lvx0BgxWl+ilU4/lgQj+MB7vwK68Gdn21WE5ZDOFjY8zjAhXRgdw==}
@@ -2769,7 +2769,7 @@ snapshots:
 
   '@fontsource/fira-code@6.0.0': {}
 
-  '@fontsource/ibm-plex-mono@5.3.0': {}
+  '@fontsource/ibm-plex-mono@6.0.0': {}
 
   '@fontsource/vt323@6.0.0': {}
 
